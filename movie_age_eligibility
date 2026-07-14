@@ -1,0 +1,20 @@
+#include <iostream>
+using namespace std ;
+
+int main (){
+    string movie_name ;
+
+    cout << "enter movie name: ";
+    cin >> movie_name ;
+
+    cout << "let's check your age eligibility " << endl ;
+
+    int age ;
+
+    cout <<"enter your age: " << endl ;
+    cin >> age ;
+
+    cout << "Are you eligible for that movie: " << (age >= 18);
+
+    return 0;
+}
